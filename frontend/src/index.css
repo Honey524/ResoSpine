@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Medical Professional Theme - Light Mode */
+    --background: 210 40% 98%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    /* Medical Blue - Primary Brand Color */
+    --primary: 210 85% 42%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 210 85% 52%;
+
+    /* Soft Teal - Secondary Actions */
+    --secondary: 185 65% 92%;
+    --secondary-foreground: 185 75% 25%;
+
+    /* Muted Backgrounds */
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    /* Accent - Medical Teal */
+    --accent: 185 75% 42%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Success - Healthy Green */
+    --success: 145 60% 45%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning - Attention Amber */
+    --warning: 35 90% 55%;
+    --warning-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 25% 88%;
+    --input: 215 25% 88%;
+    --ring: 210 85% 42%;
+
+    --radius: 0.75rem;
+
+    /* Custom gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(210 85% 42%), hsl(185 75% 42%));
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(210 40% 98%));
+    --gradient-subtle: linear-gradient(135deg, hsl(210 40% 98%), hsl(185 65% 96%));
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(215 25% 15% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(215 25% 15% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(215 25% 15% / 0.1);
+    --shadow-xl: 0 20px 25px -5px hsl(215 25% 15% / 0.1);
+    
+    /* Transitions */
+    --transition-base: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 215 30% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 215 28% 12%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 215 28% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 85% 52%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 210 85% 62%;
+
+    --secondary: 185 30% 18%;
+    --secondary-foreground: 185 65% 85%;
+
+    --muted: 215 28% 15%;
+    --muted-foreground: 215 16% 65%;
+
+    --accent: 185 65% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 145 50% 48%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 35 85% 58%;
+    --warning-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 28% 20%;
+    --input: 215 28% 20%;
+    --ring: 210 85% 52%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(210 85% 52%), hsl(185 65% 45%));
+    --gradient-card: linear-gradient(180deg, hsl(215 28% 12%), hsl(215 30% 8%));
+    --gradient-subtle: linear-gradient(135deg, hsl(215 30% 8%), hsl(185 30% 12%));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

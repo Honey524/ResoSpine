@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flask
+instance/
+.webassets-cache
+
+# PyTorch
+*.pth
+*.pt
+checkpoint/
+
+# Data
+data/raw/*/
+data/processed/*/
+*.csv
+!data/metadata.csv
+
+# Uploads and temp files
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/static/heatmaps/*
+!backend/static/heatmaps/.gitkeep
+
+# Logs
+backend/logs/*.log
+backend/logs/*.jsonl
+*.log
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React
+frontend/build/
+frontend/.pnpm-debug.log*
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
+
+# Supabase
+.supabase/
+
+# Model checkpoints (keep trained models in releases)
+# Uncomment if you want to track models in git:
+# !backend/models/*.pth
